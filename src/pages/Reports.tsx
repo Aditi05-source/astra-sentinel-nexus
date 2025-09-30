@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { AlertCircle, ExternalLink, Download } from "lucide-react";
+import FileUploadSection from "@/components/FileUploadSection";
 
 const Reports = () => {
   const vulnerabilities = [
@@ -189,6 +190,8 @@ const Reports = () => {
             </div>
           </div>
         </Card>
+
+        <FileUploadSection />
       </main>
     </div>
   );
